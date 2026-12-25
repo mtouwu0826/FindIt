@@ -1,0 +1,14 @@
+
+# NetBeans build files
+/build/
+/dist/
+
+# Personal NetBeans settings
+/nbproject/private/
+
+# IDE files
+*.class
+
+# Optional: runtime data
+# /items.txt
+# /claims.txt
